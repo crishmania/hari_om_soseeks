@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sofa-fabric",
+    "name": "Sofa Fabric",
+    "slug": "sofa-fabric",
+    "description": "Premium upholstery collections for living spaces",
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80",
+    "count": 124
+  },
+  {
+    "id": "curtain-fabric",
+    "name": "Curtain Fabric",
+    "slug": "curtain-fabric",
+    "description": "Sheers, blackout, and designer drapes",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+    "count": 98
+  },
+  {
+    "id": "pleated-fabric",
+    "name": "Pleated Fabric",
+    "slug": "pleated-fabric",
+    "description": "Textured pleats for walls and accents",
+    "image": "https://images.unsplash.com/photo-1615529328331-f8917597711f?w=800&q=80",
+    "count": 76
+  },
+  {
+    "id": "sofa-sets",
+    "name": "Sofa Sets",
+    "slug": "sofa-sets",
+    "description": "Ready-made and custom seating",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+    "count": 45
+  },
+  {
+    "id": "cushions",
+    "name": "Cushions & Throws",
+    "slug": "cushions",
+    "description": "Accent pieces to complete the look",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+    "count": 62
+  },
+  {
+    "id": "wallpaper",
+    "name": "Wallpaper & Panels",
+    "slug": "wallpaper",
+    "description": "Statement walls and soft finishes",
+    "image": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800&q=80",
+    "count": 54
+  }
+]

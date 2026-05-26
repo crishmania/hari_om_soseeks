@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p1",
+    "title": "Verona Velvet Collection",
+    "category": "sofa-fabric",
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&q=80",
+    "featured": true,
+    "special": true,
+    "badge": "Editor's Pick",
+    "description": "Italian-inspired velvet in 24 jewel tones"
+  },
+  {
+    "id": "p2",
+    "title": "Roselli™ Linen Blend",
+    "category": "curtain-fabric",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80",
+    "featured": true,
+    "special": false,
+    "badge": "New Arrival",
+    "description": "Breathable linen for sun-filled rooms"
+  },
+  {
+    "id": "p3",
+    "title": "Arquitectura™ Pleated Wall",
+    "category": "pleated-fabric",
+    "image": "https://images.unsplash.com/photo-1615529328331-f8917597711f?w=900&q=80",
+    "featured": true,
+    "special": true,
+    "badge": "Limited Edition",
+    "description": "Architectural texture for feature walls"
+  },
+  {
+    "id": "p4",
+    "title": "Heritage Chesterfield",
+    "category": "sofa-sets",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80",
+    "featured": false,
+    "special": true,
+    "badge": "Weekend Offer",
+    "description": "Hand-tufted leather with walnut legs"
+  },
+  {
+    "id": "p5",
+    "title": "Monsoon Grey Sheers",
+    "category": "curtain-fabric",
+    "image": "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?w=900&q=80",
+    "featured": true,
+    "special": false,
+    "badge": "Bestseller",
+    "description": "Soft-filter light with privacy balance"
+  },
+  {
+    "id": "p6",
+    "title": "Sage Botanical Cushions",
+    "category": "cushions",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80",
+    "featured": false,
+    "special": false,
+    "badge": null,
+    "description": "Hand-block printed cotton covers"
+  },
+  {
+    "id": "p7",
+    "title": "Copper Weave Wallpaper",
+    "category": "wallpaper",
+    "image": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=900&q=80",
+    "featured": true,
+    "special": true,
+    "badge": "Festive Special",
+    "description": "Metallic thread accent for dining walls"
+  },
+  {
+    "id": "p8",
+    "title": "Cloud Modular Sofa",
+    "category": "sofa-sets",
+    "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=900&q=80",
+    "featured": true,
+    "special": false,
+    "badge": "Trending",
+    "description": "Modular sections for open-plan homes"
+  },
+  {
+    "id": "p9",
+    "title": "Terracotta Jacquard",
+    "category": "sofa-fabric",
+    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=900&q=80",
+    "featured": false,
+    "special": false,
+    "badge": null,
+    "description": "Warm geometric weave for accent chairs"
+  },
+  {
+    "id": "p10",
+    "title": "Midnight Blackout",
+    "category": "curtain-fabric",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&q=80",
+    "featured": false,
+    "special": true,
+    "badge": "Hot Deal",
+    "description": "100% light block for master bedrooms"
+  },
+  {
+    "id": "p11",
+    "title": "Ivory Pleated Panel",
+    "category": "pleated-fabric",
+    "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?w=900&q=80",
+    "featured": false,
+    "special": false,
+    "badge": null,
+    "description": "Soft vertical pleats for TV units"
+  },
+  {
+    "id": "p12",
+    "title": "Olive Linen Set",
+    "category": "cushions",
+    "image": "https://images.unsplash.com/photo-1615529328331-f8917597711f?w=900&q=80",
+    "featured": false,
+    "special": false,
+    "badge": null,
+    "description": "Coordinated throw and cushion pack"
+  }
+]
